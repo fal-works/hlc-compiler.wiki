@@ -1,5 +1,3 @@
-# GCC Errors on Windows
-
 Not directly related to hlc-compiler, but here some info.
 
 
