@@ -33,4 +33,4 @@ undefined reference to `__imp_SymFromAddrW'
 undefined reference to `__imp_SymGetLineFromAddrW64'
 ```
 
-These might be resolved by linking `dbghelp.dll` or `dbghelp.lib`.
+These might be resolved by linking (i.e. adding to `--exFiles` option of hlc-compiler) `dbghelp.dll` or `dbghelp.lib`.
