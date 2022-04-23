@@ -1,5 +1,3 @@
-# Tips
-
 ## Be in the right place
 
 Make sure that your current working directory is correct, which is necessary to resolve some filepaths.
